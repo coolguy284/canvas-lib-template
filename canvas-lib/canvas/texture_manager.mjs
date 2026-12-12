@@ -109,7 +109,7 @@ export class TextureManager {
       texInternalFormat,
       texFormat,
       texType,
-      imageSource
+      imageSource,
     );
     
     // change downscale filter to not use mipmaps as mipmaps are not set
